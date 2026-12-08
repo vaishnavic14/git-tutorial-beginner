@@ -6,3 +6,6 @@ This is readme. The best ways are:
 - Repeat
 
 Thank you!
+
+## Summary
+It's a nice repo
